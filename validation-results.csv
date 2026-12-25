@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records with required fields,24 records with required fields,PASS,evidence/normal.txt
+T02,Empty input,Reject empty input,Empty input rejected,PASS,evidence/empty.txt
+T03,Constraint violation,Reject invalid severity,Invalid severity detected,PASS,evidence/invalid.txt
